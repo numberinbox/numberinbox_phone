@@ -1,0 +1,13 @@
+name: numberinbox_phone
+description: Phone number rules and the country picker shared by the NumberInbox apps.
+publish_to: none
+version: 0.0.1
+environment:
+  sdk: '>=3.13.0 <4.0.0'
+dependencies:
+  flutter:
+    sdk: flutter
+  dlibphonenumber: 1.1.79
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
